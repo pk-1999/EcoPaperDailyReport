@@ -8,7 +8,9 @@
 # cache
 __pycache__/
 latest_summary_*.md
+dump.json
 
 # app
 *.log
 EcoPaperDailyTask.app
+.DS_Store
