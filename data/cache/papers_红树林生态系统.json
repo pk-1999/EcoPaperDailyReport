@@ -1,0 +1,45 @@
+{
+  "updated_at": "2026-06-24 09:35:13",
+  "papers": [
+    {
+      "source": "GoogleWeb",
+      "title": "A systematic review of unmanned aerial vehicles (UAVs) for coastal ecosystem monitoring",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666017226000763",
+      "keywords": "UAV, remote sensing, coastal ecosystems, biomass estimation, drone technology",
+      "abstract": "Unmanned Aerial Vehicle (UAV) remote sensing has gained increasing attention in the scientific community and has rapidly evolved into a widely used tool for diverse applications, particularly in coastal environment monitoring. This study presents a comprehensive review of UAV-based coastal ecosystem monitoring by analysing 1972 research articles published between 2020 and 2024. Following the PRISMA framework, 406 articles were systematically selected, from which 100 studies underwent detailed technical and ecological analysis. The review critically evaluates UAV platforms, sensor technologies, ecological applications, spatial resolutions, analytical algorithms, field validation approaches, software tools, and observed limitations.",
+      "authors": "Randika K. Makumbura",
+      "date": "2026-04-24",
+      "verification_status": "verified"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "Marine monitoring using UAVs: A bibliometric and systematic review from 2022 to 2025 addressing macroalgae and organic waste in marine environment",
+      "url": "https://www.sciencedirect.com/science/article/pii/S027277142600065X",
+      "keywords": "UAV, marine monitoring, macroalgae, organic waste, bibliometric analysis",
+      "abstract": "According to the Sustainable Development Goals (SDGs), targets such as “conserve and sustainably use the oceans, seas, and marine resources for sustainable development” have gained prominence and are increasingly prioritized by governmental and scientific agendas worldwide. This article presents a systematic and bibliometric review of the recent scientific literature on macroalgae monitoring using UAVs, applying the PRISMA methodology. The review summarizes recent UAV-based methodological developments for macroalgae detection and biomass assessment and consolidating the main technical limitations and research gaps reported in the literature.",
+      "authors": "Mariana T. Moraes",
+      "date": "2026-02-09",
+      "verification_status": "verified"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "Detailed Classification of Vegetation and Assessment of Carbon Stock in the Liaohe Estuary Wetlands Based on Sentinel-2 Imagery",
+      "url": "https://www.researchgate.net/publication/407261031_Detailed_Classification_of_Vegetation_and_Assessment_of_Carbon_Stock_in_the_Liaohe_Estuary_Wetlands_Based_on_Sentinel-2_Imagery",
+      "keywords": "Sentinel-2, vegetation classification, blue carbon, wetland carbon stock, remote sensing",
+      "abstract": "Most remote sensing extraction studies utilizing vegetation indices typically classify and extract land cover features based on the phenological characteristics of plant communities. This study presents a detailed classification of vegetation types in the Liaohe Estuary Wetlands using Sentinel-2 imagery (2019–2024) and evaluates the spatial distribution of carbon stocks. A combination of object-based image analysis and machine learning algorithms was employed to improve classification accuracy, followed by carbon stock estimation using field-measured biomass-to-carbon conversion factors.",
+      "authors": "Haoze Wang",
+      "date": "2026-06-18",
+      "verification_status": "verified"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "Estimation of carbon stock for disaster risk reduction: A study in Pandeglang Regency, Indonesia",
+      "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1618/1/012029",
+      "keywords": "carbon stock, disaster risk reduction, Sentinel-2, Random Forest, Indonesia",
+      "abstract": "Coastal regions in Indonesia face increasing climate-related hazards, highlighting the need for ecosystem-based disaster risk reduction strategies. This study estimates above-ground carbon stocks in Pandeglang Regency using Sentinel-2 imagery (2019–2024) analyzed via Random Forest classification within Google Earth Engine. Land cover changes were mapped to quantify carbon stock variations across forest, mangrove, and agricultural areas. Results demonstrate that conservation of mangrove ecosystems contributes significantly to carbon sequestration and coastal protection, supporting integrated disaster risk reduction planning.",
+      "authors": "D A Lestari",
+      "date": "2026-05-01",
+      "verification_status": "verified"
+    }
+  ]
+}

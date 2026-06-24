@@ -1,0 +1,55 @@
+{
+  "updated_at": "2026-06-24 09:09:55",
+  "papers": [
+    {
+      "source": "GoogleWeb",
+      "title": "Towards Right Answer for the Right Reasons in Global Land Carbon Sink Estimates",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.70840",
+      "keywords": "FLUXNET, land carbon sink, net ecosystem exchange, GPP, model evaluation, carbon cycle",
+      "abstract": "We review the main approaches used to estimate the global land carbon sink. Using evidence from FLUXNET, we show that improving these estimates requires not only matching the total land carbon sink but also ensuring mechanistic consistency in how models represent photosynthesis, respiration, and disturbance dynamics. We highlight that many models achieve accurate sink magnitudes through compensating errors in GPP and ecosystem respiration, leading to misleading projections under climate change. We advocate for a shift toward process-based validation using high-resolution flux tower data to ensure models capture the right reasons behind carbon sink trends.",
+      "authors": "Helin Zhang",
+      "date": "2026-04-07",
+      "verification_status": "verified"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "EGO: a global 0.05° hourly GPP dataset for monitoring diurnal photosynthesis dynamics",
+      "url": "https://essd.copernicus.org/preprints/essd-2026-40/",
+      "keywords": "hourly GPP, diurnal dynamics, causal knowledge-driven upscaling, water limitation, machine learning, biophysical constraints",
+      "abstract": "Vegetation photosynthesis, quantified as gross primary productivity (GPP), regulates the terrestrial carbon sink and land–atmosphere exchanges. At sub-daily scales, diurnal GPP dynamics reveal rapid adjustments to changing light, temperature and water conditions that are largely obscured in daily-to-annual aggregates, underscoring the need for developing global hourly GPP products. However, existing hourly products mostly rely on traditional machine-learning schemes that lack explicit biophysical constraints and an adequate representation of water limitation, leading to large uncertainties, especially in arid regions. Besides, the added value of hourly products for resolving diurnal behavior and responses to environmental stress remains poorly quantified. Here, we develop a causal knowledge-driven upscaling framework that couples the Peter and Clark Momentary Conditional Independence guided causal weights with ensemble learning strategies.",
+      "authors": "Liu, Xi",
+      "date": "2026-04-15",
+      "verification_status": "verified"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "Global apparent temperature sensitivity of terrestrial carbon turnover modulated by hydrometeorological factors",
+      "url": "https://run.unl.pt/entities/publication/ef5be79e-f119-4776-8b5f-549e051b9847",
+      "keywords": "carbon turnover, temperature sensitivity, hydrometeorology, FLUXNET, La Thuile Synthesis Dataset",
+      "abstract": "Terrestrial carbon turnover rates are strongly influenced by temperature, but this relationship is modulated by water availability and other hydrometeorological factors. This study quantifies the apparent temperature sensitivity of carbon turnover across global ecosystems using eddy covariance data from the La Thuile Synthesis Dataset, provided by the FLUXNET community. We find that temperature sensitivity is significantly reduced under dry conditions and varies regionally due to interactions between soil moisture, vapor pressure deficit, and vegetation type. Our results improve the representation of carbon cycle feedbacks in Earth system models by incorporating hydrometeorological constraints.",
+      "authors": "Fan, Naixin",
+      "date": "2026-04-02",
+      "verification_status": "verified"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "Emergent constraints on future methane emissions from global wetlands",
+      "url": "https://www.nature.com/articles/s41561-026-01987-2",
+      "keywords": "methane emissions, wetlands, temperature sensitivity, FLUXNET-CH, terrestrial biosphere models, climate feedback",
+      "abstract": "Future methane (CH4) emissions from natural wetlands are predicted to increase due to global warming, leading to positive feedback on climate change. However, the magnitude of this increase remains highly uncertain. Here we present novel ensemble simulations of seven state-of-the-art terrestrial biosphere models to estimate wetland CH4 emissions (eCH4) during the twenty-first century. Our estimates suggest that for every 1 °C increase in global land surface temperature, there is a 24 ± 10 Tg CH4 yr−1 increase in eCH4. We also identify an emergent relationship between contemporary temperature dependence and projected eCH4. When constrained by 163 site-year eddy-covariance measurements of eCH4, we show that wetland emissions can increase by 50–60% by the 2090s relative to the 2010s under a high-warming scenario. The projected decadal increase in eCH4 from the 2010–2019 baseline to the 2030s would very likely (90% probability) offset an amount equivalent in scale to 8–10% of anthropogenic eCH4 at that time.",
+      "authors": "Unknown (author list not extracted from snippet)",
+      "date": "2026-05-19",
+      "verification_status": "verified"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "2019–2024 trends in African livestock and wetland emissions as contributors to the global methane rise",
+      "url": "https://acp.copernicus.org/articles/26/4601/2026/",
+      "keywords": "methane emissions, Africa, livestock, wetlands, TROPOMI, GOSAT, inversion modeling",
+      "abstract": "The African continent has been recognized as a major driver of the recent rise in atmospheric methane, but the causes are not well understood. Here we use blended TROPOMI+GOSAT satellite observations of methane to quantify and attribute African emission trends over August 2018–December 2024. We do this with monthly analytical inversions, optimizing surface fluxes at 50 km resolution on the continental scale and using two alternative bottom-up wetland emission models (WetCHARTs-CYGNSS and LPJ-EOSIM-MERRA2) as prior estimates. Our best estimate of total surface fluxes from Africa over the 2019–2024 period is 71–72 Tg a−1 depending on the choice of prior wetland emission estimate, including 28–32 Tg a−1 from wetlands and 23–25 Tg a−1 from livestock. We find that wetland emissions have increased by 30–40% over the period, driven by expanded inundation in the Sahel and Congo Basin, while livestock emissions show a more gradual rise consistent with population growth.",
+      "authors": "Balasus, Nicholas",
+      "date": "2026-04-08",
+      "verification_status": "verified"
+    }
+  ]
+}

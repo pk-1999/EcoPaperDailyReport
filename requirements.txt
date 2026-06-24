@@ -1,0 +1,8 @@
+openai
+arxiv
+gitpython
+python-dotenv
+elsapy
+chromadb
+requests
+beautifulsoup4

@@ -1,0 +1,996 @@
+[
+    {
+        "@_fa": "true",
+        "load-date": "2025-11-17T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0923753425062635"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0923753425062635?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.annonc.2025.11.005",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0923753425062635",
+        "dc:title": "Tucatinib and trastuzumab emtansine for patients with previously treated HER2-positive locally advanced and metastatic breast cancer: primary analysis of the randomized phase III trial HER2CLIMB-02",
+        "dc:creator": "S. A. Hurvitz",
+        "prism:publicationName": "Annals of Oncology",
+        "prism:coverDate": "2025-11-17",
+        "prism:doi": "10.1016/j.annonc.2025.11.005",
+        "openaccess": true,
+        "pii": "S0923753425062635",
+        "authors": {
+            "author": [
+                {
+                    "$": "S. A. Hurvitz"
+                },
+                {
+                    "$": "S. Loi"
+                },
+                {
+                    "$": "V. F. Borges"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-10-06T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0882401025008204"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0882401025008204?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.micpath.2025.108095",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0882401025008204",
+        "dc:title": "Unveiling the entomopathogenic potential of <ce:italic>Clonostachys rosea</ce:italic> CR 02 against the green peach aphid, <ce:italic>Myzus persicae</ce:italic> in potato - an <ce:italic>in-vitro</ce:italic> and <ce:italic>in-silico</ce:italic> approach",
+        "dc:creator": "Shajith Basha Jaffer",
+        "prism:publicationName": "Microbial Pathogenesis",
+        "prism:volume": "209",
+        "prism:coverDate": "2025-12-31",
+        "prism:startingPage": "108095",
+        "prism:doi": "10.1016/j.micpath.2025.108095",
+        "openaccess": true,
+        "pii": "S0882401025008204",
+        "authors": {
+            "author": [
+                {
+                    "$": "Shajith Basha Jaffer"
+                },
+                {
+                    "$": "Parthiban V. Kumaresan"
+                },
+                {
+                    "$": "Anandham Rangasamy"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-11-12T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0981942825012975"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0981942825012975?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.plaphy.2025.110769",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0981942825012975",
+        "dc:title": "Multi-omics insight into the adaptation mechanism of desert cyanobacterium <ce:italic>Chroococcidiopsis</ce:italic> sp. ASB-02 under salinity stress",
+        "dc:creator": "Caiyan Li",
+        "prism:publicationName": "Plant Physiology and Biochemistry",
+        "prism:volume": "229",
+        "prism:coverDate": "2025-12-31",
+        "prism:startingPage": "110769",
+        "prism:doi": "10.1016/j.plaphy.2025.110769",
+        "openaccess": false,
+        "pii": "S0981942825012975",
+        "authors": {
+            "author": [
+                {
+                    "$": "Caiyan Li"
+                },
+                {
+                    "$": "Zixu Chen"
+                },
+                {
+                    "$": "Gaohong Wang"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-08-13T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0344033825003693"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0344033825003693?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.prp.2025.156176",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0344033825003693",
+        "dc:title": "Evaluation of the LAMP-IDE-AI platform for the detection of the <ce:italic>HLA-B*15:02</ce:italic> allele in clinical application",
+        "dc:creator": "Ting Wu",
+        "prism:publicationName": "Pathology - Research and Practice",
+        "prism:volume": "274",
+        "prism:coverDate": "2025-10-31",
+        "prism:startingPage": "156176",
+        "prism:doi": "10.1016/j.prp.2025.156176",
+        "openaccess": true,
+        "pii": "S0344033825003693",
+        "authors": {
+            "author": [
+                {
+                    "$": "Ting Wu"
+                },
+                {
+                    "$": "Yaoyao Jia"
+                },
+                {
+                    "$": "Qiaoling Chen"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-06-23T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0141022925001206"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0141022925001206?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.enzmictec.2025.110700",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0141022925001206",
+        "dc:title": "Crystal structure of cyclohexylamine oxidase from <ce:italic>Acinetobacter</ce:italic> sp. YT\u221202 reveals key residues for catalytic activity and substrate specificity",
+        "dc:creator": "Jing Wu",
+        "prism:publicationName": "Enzyme and Microbial Technology",
+        "prism:volume": "190",
+        "prism:coverDate": "2025-10-31",
+        "prism:startingPage": "110700",
+        "prism:doi": "10.1016/j.enzmictec.2025.110700",
+        "openaccess": false,
+        "pii": "S0141022925001206",
+        "authors": {
+            "author": [
+                {
+                    "$": "Jing Wu"
+                },
+                {
+                    "$": "Zhenggang Han"
+                },
+                {
+                    "$": "Dazhong Yan"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-11-03T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0010465525004333"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0010465525004333?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.cpc.2025.109932",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0010465525004333",
+        "dc:title": "IRAND-Sim-02: A flexible GUI-based simulation package for the IRAND (IRan ANtineutrino Detector)",
+        "dc:creator": "Mahdieh Sadat Mousavi",
+        "prism:publicationName": "Computer Physics Communications",
+        "prism:volume": "319",
+        "prism:coverDate": "2026-02-28",
+        "prism:startingPage": "109932",
+        "prism:doi": "10.1016/j.cpc.2025.109932",
+        "openaccess": false,
+        "pii": "S0010465525004333",
+        "authors": {
+            "author": [
+                {
+                    "$": "Mahdieh Sadat Mousavi"
+                },
+                {
+                    "$": "Faezeh Rahmani"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-02-24T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0167494325000597"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0167494325000597?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.archger.2025.105802",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0167494325000597",
+        "dc:title": "Association of the HLA-DQB1*02 allele with lower tauopathy in Alzheimer's disease",
+        "dc:creator": "Taha I. Huda",
+        "prism:publicationName": "Archives of Gerontology and Geriatrics",
+        "prism:volume": "133",
+        "prism:coverDate": "2025-06-30",
+        "prism:startingPage": "105802",
+        "prism:doi": "10.1016/j.archger.2025.105802",
+        "openaccess": false,
+        "pii": "S0167494325000597",
+        "authors": {
+            "author": [
+                {
+                    "$": "Taha I. Huda"
+                },
+                {
+                    "$": "Timothy J. Fawcett"
+                },
+                {
+                    "$": "George Blanck"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-11-22T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S026322412503180X"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S026322412503180X?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.measurement.2025.119821",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S026322412503180X",
+        "dc:title": "On-orbit relative radiometric calibration of the wide field-of-view GF-5-02/DPC sensor based on GOES/ABI",
+        "dc:creator": "Bihai Tu",
+        "prism:publicationName": "Measurement",
+        "prism:volume": "260",
+        "prism:coverDate": "2026-02-10",
+        "prism:startingPage": "119821",
+        "prism:doi": "10.1016/j.measurement.2025.119821",
+        "openaccess": false,
+        "pii": "S026322412503180X",
+        "authors": {
+            "author": [
+                {
+                    "$": "Bihai Tu"
+                },
+                {
+                    "$": "Pingping Yao"
+                },
+                {
+                    "$": "Jin Hong"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-06-28T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0168900225005571"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0168900225005571?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.nima.2025.170756",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0168900225005571",
+        "dc:title": "TROPix: A parametric tool reproducing the output of the HEPD-02 pixel detector",
+        "dc:creator": "Simona Bartocci",
+        "prism:publicationName": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+        "prism:volume": "1080",
+        "prism:coverDate": "2025-11-30",
+        "prism:startingPage": "170756",
+        "prism:doi": "10.1016/j.nima.2025.170756",
+        "openaccess": false,
+        "pii": "S0168900225005571",
+        "authors": {
+            "author": [
+                {
+                    "$": "Simona Bartocci"
+                },
+                {
+                    "$": "Roberto Battiston"
+                },
+                {
+                    "$": "Paolo Zuccon"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-12-05T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0006497125032689"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0006497125032689?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1182/blood-2025-693",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0006497125032689",
+        "dc:title": "Renal responses in a phase 1/2 study of at-02, a novel pan-amyloid depleter ig fusion protein for the treatment of patients with AL amyloidosis",
+        "dc:creator": "Gregory Bell",
+        "prism:publicationName": "Blood",
+        "prism:volume": "146",
+        "prism:coverDate": "2025-11-03",
+        "prism:startingPage": "693",
+        "prism:doi": "10.1182/blood-2025-693",
+        "openaccess": false,
+        "pii": "S0006497125032689",
+        "authors": {
+            "author": [
+                {
+                    "$": "Gregory Bell"
+                },
+                {
+                    "$": "Claire Sherman"
+                },
+                {
+                    "$": "Ahmad Masri"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-12-05T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0006497125051092"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0006497125051092?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1182/blood-2025-2362",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0006497125051092",
+        "dc:title": "TCR-T cells expressing a TCR recognizing the MPO propeptide-derived MPO132-140:HLA-a*02:01 specifically kill AML and spare healthy myeloid cells",
+        "dc:creator": "Yibin Chen",
+        "prism:publicationName": "Blood",
+        "prism:volume": "146",
+        "prism:coverDate": "2025-11-03",
+        "prism:startingPage": "2362",
+        "prism:doi": "10.1182/blood-2025-2362",
+        "openaccess": false,
+        "pii": "S0006497125051092",
+        "authors": {
+            "author": [
+                {
+                    "$": "Yibin Chen"
+                },
+                {
+                    "$": "Yanqing Huang"
+                },
+                {
+                    "$": "Jeffrey Molldrem"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-06-09T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S2329050125001019"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S2329050125001019?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.omtm.2025.101506",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S2329050125001019",
+        "dc:title": "AAV2 delivery of the <ce:italic>saCas9</ce:italic> gene results in presentation of an HLA-A<ce:sup\u00a0loc=post>\u2217</ce:sup>02:01-restricted T cell epitope potent to induce T cell cytotoxicity",
+        "dc:creator": "Susana S. Najera",
+        "prism:publicationName": "Molecular Therapy Methods & Clinical Development",
+        "prism:volume": "33",
+        "prism:coverDate": "2025-09-11",
+        "prism:startingPage": "101506",
+        "prism:doi": "10.1016/j.omtm.2025.101506",
+        "openaccess": true,
+        "pii": "S2329050125001019",
+        "authors": {
+            "author": [
+                {
+                    "$": "Susana S. Najera"
+                },
+                {
+                    "$": "Annalisa Nicastri"
+                },
+                {
+                    "$": "Ronit Mazor"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2024-07-17T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0262885624002762"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0262885624002762?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.imavis.2024.105171",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0262885624002762",
+        "dc:title": "EVA-02: A visual representation for neon genesis",
+        "dc:creator": "Yuxin Fang",
+        "prism:publicationName": "Image and Vision Computing",
+        "prism:volume": "149",
+        "prism:coverDate": "2024-09-30",
+        "prism:startingPage": "105171",
+        "prism:doi": "10.1016/j.imavis.2024.105171",
+        "openaccess": false,
+        "pii": "S0262885624002762",
+        "authors": {
+            "author": [
+                {
+                    "$": "Yuxin Fang"
+                },
+                {
+                    "$": "Quan Sun"
+                },
+                {
+                    "$": "Yue Cao"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2024-08-26T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0960852424010642"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0960852424010642?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.biortech.2024.131360",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0960852424010642",
+        "dc:title": "Self-flocculating <ce:italic>Spirulina platensis</ce:italic> CMB-02 to efficiently treat ammonia nitrogen of rare earth elements wastewater",
+        "dc:creator": "Dandan Che",
+        "prism:publicationName": "Bioresource Technology",
+        "prism:volume": "411",
+        "prism:coverDate": "2024-11-30",
+        "prism:startingPage": "131360",
+        "prism:doi": "10.1016/j.biortech.2024.131360",
+        "openaccess": false,
+        "pii": "S0960852424010642",
+        "authors": {
+            "author": [
+                {
+                    "$": "Dandan Che"
+                },
+                {
+                    "$": "Yulin Lai"
+                },
+                {
+                    "$": "Mingzi Wang"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-04-17T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0006497125009176"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0006497125009176?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1182/blood.2025028359",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0006497125009176",
+        "dc:title": "Outcomes of PLAT-02 and PLAT-03: evaluating CD19 CAR T-cell therapy and CD19-expressing T-APC support in pediatric B-ALL",
+        "dc:creator": "Colleen Annesley",
+        "prism:publicationName": "Blood",
+        "prism:volume": "146",
+        "prism:coverDate": "2025-08-14",
+        "prism:startingPage": "789",
+        "prism:endingPage": "801",
+        "prism:doi": "10.1182/blood.2025028359",
+        "openaccess": false,
+        "pii": "S0006497125009176",
+        "authors": {
+            "author": [
+                {
+                    "$": "Colleen Annesley"
+                },
+                {
+                    "$": "Kristy Seidel"
+                },
+                {
+                    "$": "Rebecca A. Gardner"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-01-30T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S1050464825000567"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S1050464825000567?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.fsi.2025.110167",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S1050464825000567",
+        "dc:title": "IPNV inactive vaccine supplemented with GEL 02 PR adjuvant: Protective efficacy, cross-protection, and stability",
+        "dc:creator": "Linfang Li",
+        "prism:publicationName": "Fish & Shellfish Immunology",
+        "prism:volume": "158",
+        "prism:coverDate": "2025-03-31",
+        "prism:startingPage": "110167",
+        "prism:doi": "10.1016/j.fsi.2025.110167",
+        "openaccess": false,
+        "pii": "S1050464825000567",
+        "authors": {
+            "author": [
+                {
+                    "$": "Linfang Li"
+                },
+                {
+                    "$": "Weitong Liu"
+                },
+                {
+                    "$": "Liming Xu"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-01-07T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S2589909025000036"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S2589909025000036?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.jtauto.2025.100268",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S2589909025000036",
+        "dc:title": "Across ancestries, HLA-B\u221708:01\u223cDRB1\u221703:01 (DR3) and HLA-DQA\u221701:02 (DR2) increase the risk to develop juvenile-onset systemic lupus erythematosus through low complement C4 levels",
+        "dc:creator": "Yves Renaudineau",
+        "prism:publicationName": "Journal of Translational Autoimmunity",
+        "prism:volume": "10",
+        "prism:coverDate": "2025-06-30",
+        "prism:startingPage": "100268",
+        "prism:doi": "10.1016/j.jtauto.2025.100268",
+        "openaccess": true,
+        "pii": "S2589909025000036",
+        "authors": {
+            "author": [
+                {
+                    "$": "Yves Renaudineau"
+                },
+                {
+                    "$": "Amandine Charras"
+                },
+                {
+                    "$": "Christian M. Hedrich"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-01-04T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S2451943X2500002X"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S2451943X2500002X?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.vas.2025.100425",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S2451943X2500002X",
+        "dc:title": "Investigating BoLA Class II DRB3*009:02 carrying cattle in Japan",
+        "dc:creator": "Sho Fujimori",
+        "prism:publicationName": "Veterinary and Animal Science",
+        "prism:volume": "27",
+        "prism:coverDate": "2025-03-31",
+        "prism:startingPage": "100425",
+        "prism:doi": "10.1016/j.vas.2025.100425",
+        "openaccess": true,
+        "pii": "S2451943X2500002X",
+        "authors": {
+            "author": [
+                {
+                    "$": "Sho Fujimori"
+                },
+                {
+                    "$": "Tatsuya Ando"
+                },
+                {
+                    "$": "Katsuro Hagiwara"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-10-30T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S1556086425028904"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S1556086425028904?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.jtho.2025.10.016",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S1556086425028904",
+        "dc:title": "First-Line Sacituzumab Govitecan Plus Pembrolizumab in Metastatic NSCLC: PD-L1 TPS Less Than 50% and More Than or Equal to 50% Cohorts of the EVOKE-02 Study",
+        "dc:creator": "Martin Reck",
+        "prism:publicationName": "Journal of Thoracic Oncology",
+        "prism:coverDate": "2025-10-30",
+        "prism:doi": "10.1016/j.jtho.2025.10.016",
+        "openaccess": false,
+        "pii": "S1556086425028904",
+        "authors": {
+            "author": [
+                {
+                    "$": "Martin Reck"
+                },
+                {
+                    "$": "Jyoti D. Patel"
+                },
+                {
+                    "$": "Byoung Chul Cho"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-11-24T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0022202X25029410"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0022202X25029410?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.jid.2025.10.109",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0022202X25029410",
+        "dc:title": "105 <ce:italic>HLA-C\u221706:02</ce:italic> is associated with response to IL-23-targeting biologic therapies in psoriasis",
+        "dc:creator": "J Saklatvala",
+        "prism:publicationName": "Journal of Investigative Dermatology",
+        "prism:volume": "145",
+        "prism:coverDate": "2025-12-31",
+        "prism:startingPage": "s284",
+        "prism:doi": "10.1016/j.jid.2025.10.109",
+        "openaccess": false,
+        "pii": "S0022202X25029410",
+        "authors": {
+            "author": [
+                {
+                    "$": "J Saklatvala"
+                },
+                {
+                    "$": "N Dand"
+                },
+                {
+                    "$": "MA Simpson"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-03-25T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S1352231025001682"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S1352231025001682?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.atmosenv.2025.121193",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S1352231025001682",
+        "dc:title": "Monitoring of aerosol optical-microphysical properties from DPC/GF-5(02): A case study of dust event in north China plain",
+        "dc:creator": "Yujia Cao",
+        "prism:publicationName": "Atmospheric Environment",
+        "prism:volume": "352",
+        "prism:coverDate": "2025-07-01",
+        "prism:startingPage": "121193",
+        "prism:doi": "10.1016/j.atmosenv.2025.121193",
+        "openaccess": true,
+        "pii": "S1352231025001682",
+        "authors": {
+            "author": [
+                {
+                    "$": "Yujia Cao"
+                },
+                {
+                    "$": "Cheng Chen"
+                },
+                {
+                    "$": "Zhengqiang Li"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2025-11-10T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S0969805125001167"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S0969805125001167?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.nucmedbio.2025.109107",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S0969805125001167",
+        "dc:title": "HtdPP-01 and HtdPP-02: Two Novel GRPR/FAP Heterodimeric Theranostics for Breast Cancer",
+        "dc:creator": "Priciana Paraiso",
+        "prism:publicationName": "Nuclear Medicine and Biology",
+        "prism:volume": "150\u2013151",
+        "prism:coverDate": "2025-12-31",
+        "prism:startingPage": "109107",
+        "prism:doi": "10.1016/j.nucmedbio.2025.109107",
+        "openaccess": false,
+        "pii": "S0969805125001167",
+        "authors": {
+            "author": [
+                {
+                    "$": "Priciana Paraiso"
+                },
+                {
+                    "$": "Le Li"
+                },
+                {
+                    "$": "Yann Seimbille"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2024-08-09T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S1369703X24002481"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S1369703X24002481?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.bej.2024.109461",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S1369703X24002481",
+        "dc:title": "Surfactin and poly\u2013\u03b3\u2013glutamic acid co\u2013production by <ce:italic>Bacillus velezensis</ce:italic> P#02 using a corn steep liquor\u2013based medium",
+        "dc:creator": "J\u00e9ssica Correia",
+        "prism:publicationName": "Biochemical Engineering Journal",
+        "prism:volume": "211",
+        "prism:coverDate": "2024-11-30",
+        "prism:startingPage": "109461",
+        "prism:doi": "10.1016/j.bej.2024.109461",
+        "openaccess": true,
+        "pii": "S1369703X24002481",
+        "authors": {
+            "author": [
+                {
+                    "$": "J\u00e9ssica Correia"
+                },
+                {
+                    "$": "Eduardo J. Gudi\u00f1a"
+                },
+                {
+                    "$": "Jos\u00e9 A. Teixeira"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2024-12-06T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S2590136224001682"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S2590136224001682?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.jvacx.2024.100595",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S2590136224001682",
+        "dc:title": "Safety and durability of the immune response after vaccination with the heterologous schedule of anti-COVID-19 vaccines SOBERANA\u00ae02 and SOBERANA\u00ae Plus in children 3\u201318 years old",
+        "dc:creator": "Dagmar Garc\u00eda-Rivera",
+        "prism:publicationName": "Vaccine: X",
+        "prism:volume": "22",
+        "prism:coverDate": "2025-01-31",
+        "prism:startingPage": "100595",
+        "prism:doi": "10.1016/j.jvacx.2024.100595",
+        "openaccess": true,
+        "pii": "S2590136224001682",
+        "authors": {
+            "author": [
+                {
+                    "$": "Dagmar Garc\u00eda-Rivera"
+                },
+                {
+                    "$": "Rinaldo Puga-G\u00f3mez"
+                },
+                {
+                    "$": "Vicente G. V\u00e9rez-Bencomo"
+                }
+            ]
+        }
+    },
+    {
+        "@_fa": "true",
+        "load-date": "2024-05-14T00:00:00.000Z",
+        "link": [
+            {
+                "@_fa": "true",
+                "@ref": "self",
+                "@href": "https://api.elsevier.com/content/article/pii/S2329050124000810"
+            },
+            {
+                "@_fa": "true",
+                "@ref": "scidir",
+                "@href": "https://www.sciencedirect.com/science/article/pii/S2329050124000810?dgcid=api_sd_search-api-endpoint"
+            }
+        ],
+        "dc:identifier": "DOI:10.1016/j.omtm.2024.101265",
+        "prism:url": "https://api.elsevier.com/content/article/pii/S2329050124000810",
+        "dc:title": "Identifying MAGE-A4-positive tumors for TCR T\u00a0cell therapies in HLA-A\u221702-eligible patients",
+        "dc:creator": "Tianjiao Wang",
+        "prism:publicationName": "Molecular Therapy - Methods & Clinical Development",
+        "prism:volume": "32",
+        "prism:coverDate": "2024-06-13",
+        "prism:startingPage": "101265",
+        "prism:doi": "10.1016/j.omtm.2024.101265",
+        "openaccess": true,
+        "pii": "S2329050124000810",
+        "authors": {
+            "author": [
+                {
+                    "$": "Tianjiao Wang"
+                },
+                {
+                    "$": "Jean-Marc Navenot"
+                },
+                {
+                    "$": "George R. Blumenschein"
+                }
+            ]
+        }
+    }
+]

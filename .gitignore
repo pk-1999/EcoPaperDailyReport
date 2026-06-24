@@ -1,0 +1,14 @@
+# env
+.env
+
+# data
+*.db
+/data/vector_db
+
+# cache
+__pycache__/
+latest_summary_*.md
+
+# app
+*.log
+EcoPaperDailyTask.app

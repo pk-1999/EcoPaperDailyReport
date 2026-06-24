@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-06-24 09:41:41",
+  "papers": [
+    {
+      "source": "Elsevier",
+      "title": "Interconnected groundwater–surface water interactions and carbon transport across a subarctic river valley",
+      "url": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041966553",
+      "keywords": "Boreal aquifer; Carbon; GW-SW interactions; Hydrogeochemistry; Hydrology",
+      "abstract": "Groundwater–surface water (GW-SW) interactions play an important role in subsurface carbon transport and transformation but remain understudied. This study investigates the aquifer-river system of the Oulankajoki River Valley in northeastern Finland to evaluate how hydrostratigraphy and recharge pathways regulate groundwater hydrogeochemistry and carbon transformation during 2022–2025, using a combination of a 3D geological model, multivariate analyses (PCA, HCA), and stable isotope analysis. Results reveal three major findings. First, carbon dynamics within the aquifer are primarily governed by hydrostratigraphy, recharge connectivity, and groundwater residence time, while redox evolution regulates transformations between organic and inorganic carbon species. Second, groundwater is DOC-poor (1.2 ± 0.6 mg L−1) and DIC-rich (20.3 ± 6.7 mg L−1) relative to surface water (DOC = 8.3 ± 1.9 mg L−1; DIC = 4.5 ± 0.2 mg L−1), indicating efficient organic carbon processing and carbonate buffering. Third, multivariate analyses identify a clear hydrogeochemical separation between shallow, recharge-dominated groundwater characterized by transient DOC transport and deeper, carbonate-buffered groundwater associated with progressive DIC accumulation under longer residence times. The conceptual model developed in this study integrates recharge pathways, carbonate weathering, redox evolution, and DOC-DIC transformation within a unified framework. These findings underscore the importance of hydrogeological heterogeneity and groundwater evolution in regulating carbon coupling within boreal aquifer systems.",
+      "authors": "Yanni Yang, Jarkko Okkonen, Kirsti Korkka-Niemi, Annika Åberg, Arto Hyvönen, Hannu Marttila",
+      "date": "2026-09-01"
+    },
+    {
+      "source": "GoogleWeb",
+      "title": "Inferring Snowpack Contributions and the Mean Elevation of Source Water to Streamflow in the Willamette River, Oregon using Water Stable Isotopes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12181979/",
+      "keywords": "",
+      "abstract": "Snowpacks are an important water source for mountainous rivers, world-wide. The timing and volume of streamflow in systems reliant on snowmelt can be affected by changes in snow accumulation and melt time. In the Cascade Range (western USA), seasonal snowpacks are predicted to decrease by over 50% within the next century. During the last decade, Cascade Range snowpacks have varied between 17% and 150% of the median 1981–2023 peak snowpack values. To understand how snowpack variation could affect Willamette River streamflow, we monitored water stable isotopes over 13 years from two sites on the mainstem and 60 streams draining small catchments across the Willamette River Basin. Small catchment water stable isotope values integrated and dampened variation in precipitation isotopes, and varied with elevation, providing a marker for determining the mean elevation from which streamflow in the Willamette River was derived. During winter, while snow accumulated in the mountains, most streamflow in the Willamette R",
+      "authors": "J Renée Brooks",
+      "date": "2025-05-04",
+      "verification_status": "verified"
+    }
+  ]
+}
