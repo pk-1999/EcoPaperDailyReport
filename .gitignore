@@ -13,4 +13,4 @@ dump.json
 # app
 *.log
 EcoPaperDailyTask.app
-.DS_Store
+*.DS_Store
